@@ -10,7 +10,7 @@ Información comprobada el 29 de diciembre de 2026. Sirve como insumo: conviene 
 - **Público:** estudiantes y principiantes en Colombia, sobre todo con recursos limitados.
 - **Solución:** una plataforma web gratuita, sin registro, que guía paso a paso.
 - **Integrantes:** [Nombres del equipo]
-- **Enlace del sitio:** [Pendiente de publicar]
+- **Enlace del sitio:** https://baxx1199.github.io/fijoWeb/
 
 ## Dato de contexto
 
@@ -53,7 +53,7 @@ Fuente: DANE (11 de diciembre de 2026). *Mercado laboral de la juventud, trimest
 - **Impresión del navegador:** genera el PDF de la hoja de vida.
 - **Google Fonts:** tipografía Archivo, con licencia abierta SIL OFL.
 - **YouTube y Google Forms:** video y formulario, una vez configurados.
-- **GitHub Pages:** alojamiento gratuito previsto.
+- **GitHub Pages:** alojamiento gratuito del sitio.
 - **Claude (inteligencia artificial):** apoyo en investigación, redacción, diseño y programación. Revisen si la asignatura pide declararlo de una forma específica.
 
 ## Diseño

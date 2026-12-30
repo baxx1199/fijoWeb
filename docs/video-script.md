@@ -14,7 +14,7 @@
 | 0:24 – 0:34 | Pantalla: se escribe en el formulario y cambia la vista previa. | «Crea tu hoja de vida con consejos y descárgala en PDF. Tus datos se quedan en tu navegador.» | 2. Arma tu hoja de vida |
 | 0:34 – 0:43 | Pantalla: se filtran cursos y luego portales. | «Filtra cursos gratuitos y encuentra portales con empleos junior y prácticas en Colombia.» | 3. Aprende y postúlate |
 | 0:43 – 0:51 | La persona practica una pregunta con el cronómetro. | «Y practica la entrevista en voz alta, con guía y cronómetro.» | 4. Practica |
-| 0:51 – 1:00 | La persona sonríe a la cámara. Aparece la dirección del sitio. | «El primer empleo tiene ruta. Empieza hoy, sin registro y sin pagar.» | [Enlace del sitio] |
+| 0:51 – 1:00 | La persona sonríe a la cámara. Aparece la dirección del sitio. | «El primer empleo tiene ruta. Empieza hoy, sin registro y sin pagar.» | baxx1199.github.io/fijoWeb |
 
 ## Para grabar
 
