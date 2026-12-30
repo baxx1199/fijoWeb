@@ -9,6 +9,9 @@
     "Redes y soporte": ["network", "tone-green"],
     "Ciberseguridad": ["shield", "tone-ink"],
     "Nube": ["cloud", "tone-yellow"],
+    "Inteligencia artificial": ["spark", "tone-magenta"],
+    "Habilidades blandas": ["chat", "tone-green"],
+    "Idiomas": ["globe", ""],
     "Público": ["building", "tone-green"],
     "General": ["briefcase", ""],
     "Especializado en TI": ["code", "tone-magenta"]

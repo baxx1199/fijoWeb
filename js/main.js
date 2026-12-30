@@ -16,6 +16,8 @@
     network: '<rect x="9" y="2" width="6" height="5"/><rect x="2" y="17" width="6" height="5"/><rect x="16" y="17" width="6" height="5"/><path d="M12 7v5M5 17v-5h14v5"/>',
     shield: '<path d="M12 2 4 5v7c0 5 3.500 8 8 10 4.500-2 8-5 8-10V5z"/><path d="m8.500 12 2.500 3 4.500-6"/>',
     cloud: '<path d="M7 19a5 5 0 0 1-.500-10A6 6 0 0 1 18 10a4.500 4.500 0 0 1-.500 9z"/>',
+    spark: '<path d="M10 3l2.200 5.800L18 11l-5.800 2.200L10 19l-2.200-5.800L2 11l5.800-2.200zM19 15v6M16 18h6"/>',
+    globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z"/>',
     building: '<path d="M4 21V9l8-6 8 6v12zM9 21v-6h6v6"/>',
     briefcase: '<rect x="2" y="7" width="20" height="13" rx="1"/><path d="M8 7V4h8v3M2 13h20"/>',
     video: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/>',

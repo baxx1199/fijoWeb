@@ -25,7 +25,7 @@ Fuente: DANE (11 de diciembre de 2026). *Mercado laboral de la juventud, trimest
 | Inicio | `index.html` | Presenta el problema con una cifra citada, ayuda a elegir por dónde empezar y resume el recorrido. |
 | Tu ruta | `roadmap.html` | Seis etapas, 23 tareas y una barra de progreso con un bus que avanza. Guarda el avance. |
 | Hoja de vida | `cv-builder.html` | Formulario guiado con consejos, vista previa en vivo, lista de revisión, ejemplo ficticio y exportación a PDF. |
-| Cursos | `courses.html` | 12 cursos gratuitos con filtros por área, duración, idioma y certificado. |
+| Cursos | `courses.html` | 24 cursos gratuitos (tecnología, IA, habilidades blandas e inglés) con filtros por área, duración, idioma y certificado. |
 | Portales | `portals.html` | 11 portales con filtros por tipo y por lo que se busca, más consejos contra ofertas falsas. |
 | Entrevistas | `interviews.html` | 15 preguntas con guía, método STAR, pregunta al azar y cronómetro de 90 segundos. |
 | Recursos | `resources.html` | Infografía, video, podcast con texto y tres documentos descargables. |
@@ -86,7 +86,7 @@ Fuente: DANE (11 de diciembre de 2026). *Mercado laboral de la juventud, trimest
 
 ## Fuentes de los cursos
 
-Se consultó la ficha oficial de cada curso.
+Se consultó la página oficial de cada curso: los 12 primeros el 29 de diciembre de 2026 y los 12 últimos, desde «Introducción a la IA moderna», el 30 de diciembre.
 
 | Curso | Proveedor | Duración | Idioma | Certificado gratis | Enlace |
 |---|---|---|---|---|---|
@@ -102,6 +102,18 @@ Se consultó la ficha oficial de cada curso.
 | Linux Unhatched | Cisco Networking Academy | 8 horas | Español | Sí, insignia digital | https://www.netacad.com/courses/linux-unhatched?courseLang=es-XL |
 | Introducción a la ciberseguridad | Cisco Networking Academy | 6 horas | Español | Sí, insignia digital | https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=es-XL |
 | Conceptos de la nube | Microsoft Learn | 56 min | Español | No | https://learn.microsoft.com/es-es/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/ |
+| Introducción a la IA moderna | Cisco Networking Academy | 6 horas | Español | Sí, insignia digital | https://www.netacad.com/courses/introduction-to-modern-ai?courseLang=es-XL |
+| Introducción a la IA generativa y los agentes | Microsoft Learn | 37 min | Español | No | https://learn.microsoft.com/es-es/training/modules/fundamentals-generative-ai/ |
+| Generación de códigos de software con inteligencia artificial | SENA (Betowa) | 48 horas | Español | Sí, del SENA | https://betowa.sena.edu.co/oferta?search=inteligencia&modality=V |
+| Intro to Machine Learning | Kaggle Learn | 3 horas | Inglés | Sí, de Kaggle | https://www.kaggle.com/learn/intro-to-machine-learning |
+| Comunicación empresarial | HP LIFE | Hasta 60 min | Español | Sí, de HP LIFE | https://www.life-global.org/es/course/135-comunicaci%C3%B3n-empresarial |
+| Presentaciones efectivas | HP LIFE | Hasta 60 min | Español | Sí, de HP LIFE | https://www.life-global.org/es/course/139-presentaciones-efectivas |
+| Pensamiento crítico en la era de la IA | HP LIFE | Hasta 60 min | Español | Sí, de HP LIFE | https://www.life-global.org/es/course/441-pensamiento-cr%C3%ADtico-en-la-era-de-la-ia |
+| Comunicación en equipos de trabajo | SENA (Betowa) | 48 horas | Español | Sí, del SENA | https://betowa.sena.edu.co/oferta?search=equipo&modality=V |
+| Desarrollo de la inteligencia emocional en lo personal y laboral | SENA (Betowa) | 40 horas | Español | Sí, del SENA | https://betowa.sena.edu.co/oferta?search=inteligencia&modality=V |
+| English Does Work, nivel 1 | SENA (Betowa) | 48 horas | Inglés | Sí, del SENA | https://betowa.sena.edu.co/oferta?search=Ingles&modality=V |
+| A2 English for Developers | freeCodeCamp | A tu ritmo | Inglés | Sí, al aprobar el examen | https://www.freecodecamp.org/learn/a2-english-for-developers/ |
+| 1st English Course | USA Learns | 20 unidades, a tu ritmo | Inglés | La página no lo indica | https://www.usalearns.org/1st-free-online-english-course |
 
 - El certificado del SENA se apoya en su portal de certificados (https://certificados.sena.edu.co/) y en notas de prensa: la ficha de cada curso no lo detalla. La inscripción depende de los cupos.
 - «Certificado» incluye las insignias digitales de Cisco. Los cursos de Microsoft Learn otorgan logros en el perfil, no un certificado.
