@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es-CO" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practica la entrevista | FijoWeb</title>
+  <meta name="description" content="Preguntas frecuentes en entrevistas junior de tecnología, con guía para responder y un cronómetro para practicar.">
+  <meta property="og:title" content="Practica la entrevista | FijoWeb">
+  <meta property="og:description" content="Preguntas frecuentes en entrevistas junior de tecnología, con guía para responder y un cronómetro para practicar.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta name="theme-color" content="#ffc914">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="header-row">
+        <a class="brand" href="index.html" aria-label="FijoWeb, ir al inicio">FijoWeb</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-icon="menu">Menú</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="roadmap.html">Tu ruta</a></li>
+          <li><a href="cv-builder.html">Hoja de vida</a></li>
+          <li><a href="courses.html">Cursos</a></li>
+          <li><a href="portals.html">Portales</a></li>
+          <li><a href="interviews.html" aria-current="page">Entrevistas</a></li>
+          <li><a href="resources.html">Recursos</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-head accent-green">
+      <div class="wrap stack">
+        <h1>Practica la entrevista</h1>
+        <p class="lead">Responde en voz alta, compara con la guía y repite. No memorices los ejemplos: cámbialos por tu propia historia.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="wrap stack-lg">
+        <section class="practice on-dark" aria-labelledby="practice-title">
+          <h2 id="practice-title" style="font-size: 1.3rem">Pregunta al azar</h2>
+          <p class="practice-question" id="practice-question" aria-live="polite">Activa JavaScript para practicar con preguntas al azar.</p>
+          <p><span class="sr-only">Tiempo restante: </span><span class="practice-timer" id="practice-timer" role="timer">1:30</span></p>
+          <div class="btn-row">
+            <button class="btn" type="button" id="practice-start">Iniciar 90 segundos</button>
+            <button class="btn btn-outline" type="button" id="practice-next">Otra pregunta</button>
+            <button class="btn btn-outline" type="button" id="practice-guide">Ver la guía</button>
+          </div>
+          <p id="practice-status" role="status"></p>
+        </section>
+
+        <section class="split" aria-labelledby="star">
+          <h2 id="star">Método STAR para contar tus historias</h2>
+          <div class="stack">
+            <p>Sirve para las preguntas que empiezan con «cuéntame de una vez que…». Son cuatro partes, en este orden:</p>
+            <ol>
+              <li><strong>Situación:</strong> dónde estabas y qué pasaba.</li>
+              <li><strong>Tarea:</strong> qué te correspondía resolver.</li>
+              <li><strong>Acción:</strong> qué hiciste tú, paso a paso.</li>
+              <li><strong>Resultado:</strong> qué cambió y qué aprendiste.</li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="stack-lg" aria-labelledby="questions">
+          <div class="stack">
+            <h2 id="questions">Preguntas y cómo responderlas</h2>
+            <div class="chips" role="group" aria-label="Filtrar por tipo de pregunta">
+              <button class="chip" type="button" value="" aria-pressed="true">Todas</button>
+              <button class="chip" type="button" value="Personal" aria-pressed="false">Personales</button>
+              <button class="chip" type="button" value="Situación" aria-pressed="false">De situación</button>
+              <button class="chip" type="button" value="Técnica" aria-pressed="false">Técnicas</button>
+              <button class="chip" type="button" value="Tus preguntas" aria-pressed="false">Tus preguntas</button>
+            </div>
+            <p class="muted" data-count role="status">15 preguntas</p>
+          </div>
+          <div class="qa-list">
+            <details class="qa" data-type="Personal" data-question="Cuéntame sobre ti.">
+              <summary><span class="qa-type">Personal</span> Cuéntame sobre ti.</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Si sabes resumir y si tu perfil encaja con el cargo.</p></div>
+                <div><h3>Cómo responder</h3><p>Usa tres partes: quién eres hoy, qué has hecho relacionado con el cargo y qué buscas. No pases de un minuto.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Estudio tercer semestre de Sistemas. Este año hice un inventario digital para el laboratorio y descubrí que me gusta resolver problemas de soporte. Busco mi primer empleo en una mesa de ayuda.</p></div>
+                <div><h3>Evita</h3><p>Contar toda tu vida o leer la hoja de vida.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Personal" data-question="No tienes experiencia. ¿Por qué deberíamos elegirte?">
+              <summary><span class="qa-type">Personal</span> No tienes experiencia. ¿Por qué deberíamos elegirte?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Cómo presentas lo que sí puedes aportar.</p></div>
+                <div><h3>Cómo responder</h3><p>Reconoce que es tu primer empleo y pasa rápido a una prueba: un proyecto, un curso terminado o un trabajo donde mostraste responsabilidad.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Sería mi primer empleo en tecnología. Ya creé una página para un negocio familiar y la mantengo al día. Aprendo rápido y sé pedir ayuda cuando me bloqueo.</p></div>
+                <div><h3>Evita</h3><p>Disculparte o decir solo «tengo muchas ganas».</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Personal" data-question="¿Por qué quieres trabajar aquí?">
+              <summary><span class="qa-type">Personal</span> ¿Por qué quieres trabajar aquí?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Si investigaste la empresa y el cargo.</p></div>
+                <div><h3>Cómo responder</h3><p>Une un dato real de la empresa con algo que quieres aprender o aportar.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Vi que desarrollan software para clínicas. Me interesa ese sector y la oferta menciona Python, que es lo que estoy aprendiendo.</p></div>
+                <div><h3>Evita</h3><p>Responder solo «necesito el trabajo» o dar una respuesta que sirva para cualquier empresa.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Personal" data-question="¿Cuál es una debilidad tuya?">
+              <summary><span class="qa-type">Personal</span> ¿Cuál es una debilidad tuya?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Si te conoces y haces algo por mejorar.</p></div>
+                <div><h3>Cómo responder</h3><p>Nombra una debilidad real que no impida hacer el trabajo y explica qué haces para mejorarla.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Me costaba preguntar cuando me bloqueaba. Ahora me doy 30 minutos para investigar y luego pregunto mostrando lo que ya intenté.</p></div>
+                <div><h3>Evita</h3><p>Decir «soy perfeccionista» o que no tienes debilidades.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Personal" data-question="¿Cuál es tu aspiración salarial?">
+              <summary><span class="qa-type">Personal</span> ¿Cuál es tu aspiración salarial?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Si tu expectativa se ajusta al cargo.</p></div>
+                <div><h3>Cómo responder</h3><p>Consulta antes el rango en ofertas parecidas. Da un rango y muestra que puedes conversarlo.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Según ofertas similares en Bogotá, pienso en un rango entre X y Y. Me gustaría conocer también los beneficios y el tipo de contrato.</p></div>
+                <div><h3>Evita</h3><p>Inventar una cifra o decir «lo que sea».</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Personal" data-question="Tell me about yourself.">
+              <summary><span class="qa-type">Personal</span> <span lang="en">Tell me about yourself.</span></summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Tu nivel real de inglés, no la perfección.</p></div>
+                <div><h3>Cómo responder</h3><p>Prepara cuatro frases cortas: nombre y estudio, qué sabes hacer, un proyecto y qué buscas. Practícalas en voz alta.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p lang="en">My name is Alex and I study Systems Engineering. I know the basics of networks and Linux. Last semester I built an inventory for our lab. I am looking for my first job in IT support.</p></div>
+                <div><h3>Evita</h3><p>Memorizar un texto largo que no puedas explicar.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Situación" data-question="Cuéntame de un problema que hayas resuelto.">
+              <summary><span class="qa-type">De situación</span> Cuéntame de un problema que hayas resuelto.</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Cómo piensas y qué hiciste tú.</p></div>
+                <div><h3>Cómo responder</h3><p>Usa el método STAR: situación, tarea, acción y resultado. Vale un ejemplo de clase o de otro trabajo.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>En un proyecto de clase la página no cargaba en celulares. Me ofrecí a revisarla, encontré un ancho fijo en el CSS y lo cambié. La entregamos a tiempo y funcionó en todos los equipos.</p></div>
+                <div><h3>Evita</h3><p>Decir siempre «hicimos» sin aclarar tu parte.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Situación" data-question="Un usuario dice que no tiene internet. ¿Qué haces?">
+              <summary><span class="qa-type">De situación</span> Un usuario dice que no tiene internet. ¿Qué haces?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Que sigas un orden y trates bien a la persona.</p></div>
+                <div><h3>Cómo responder</h3><p>Pregunta primero, descarta lo simple y avanza por pasos: cable o wifi, si falla en otros equipos, dirección IP, prueba al router y prueba a un sitio externo. Registra la solución.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Le pregunto desde cuándo falla y si afecta a otros. Reviso la conexión, luego la IP y hago ping al router. Si no lo resuelvo, lo escalo con todo lo que ya probé.</p></div>
+                <div><h3>Evita</h3><p>Pedir que reinicie todo sin preguntar nada.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Situación" data-question="¿Qué haces cuando no sabes algo?">
+              <summary><span class="qa-type">De situación</span> ¿Qué haces cuando no sabes algo?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Tu forma de aprender y de pedir ayuda.</p></div>
+                <div><h3>Cómo responder</h3><p>Describe tu método: entender el problema, buscar en la documentación, hacer una prueba pequeña y preguntar con contexto.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Leo el mensaje de error completo y busco en la documentación oficial. Si en un rato no avanzo, pregunto y muestro qué intenté.</p></div>
+                <div><h3>Evita</h3><p>Decir que nunca te pasa.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Técnica" data-question="¿Qué es una API?">
+              <summary><span class="qa-type">Técnica</span> ¿Qué es una API?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Si puedes explicar un concepto con palabras simples.</p></div>
+                <div><h3>Cómo responder</h3><p>Da una definición corta y un ejemplo cotidiano.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Es una forma acordada para que dos programas se comuniquen. Por ejemplo, una aplicación del clima le pide los datos a un servicio y este responde, casi siempre en formato JSON.</p></div>
+                <div><h3>Evita</h3><p>Repetir una definición que no puedas ampliar.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Técnica" data-question="¿Qué diferencia hay entre GET y POST?">
+              <summary><span class="qa-type">Técnica</span> ¿Qué diferencia hay entre GET y POST?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Bases de cómo funciona la web.</p></div>
+                <div><h3>Cómo responder</h3><p>GET pide información y no debería cambiar nada. POST envía datos para que el servidor los procese, por ejemplo al crear un registro.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Uso GET para ver una lista de productos y POST para enviar un formulario que crea uno nuevo.</p></div>
+                <div><h3>Evita</h3><p>Decir que POST es seguro por sí solo: los datos necesitan HTTPS.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Técnica" data-question="¿Qué son una llave primaria y una llave foránea?">
+              <summary><span class="qa-type">Técnica</span> ¿Qué son una llave primaria y una llave foránea?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Bases de datos relacionales.</p></div>
+                <div><h3>Cómo responder</h3><p>La primaria identifica cada fila sin repetirse. La foránea guarda la llave de otra tabla para relacionarlas.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>En una tabla de pedidos, el número de pedido es la llave primaria. El código del cliente es una llave foránea que apunta a la tabla de clientes.</p></div>
+                <div><h3>Evita</h3><p>Definirlas sin un ejemplo con tablas.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Técnica" data-question="¿Para qué sirve Git?">
+              <summary><span class="qa-type">Técnica</span> ¿Para qué sirve Git?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Si puedes trabajar en equipo sobre el mismo código.</p></div>
+                <div><h3>Cómo responder</h3><p>Explica que guarda el historial de cambios y permite trabajar en ramas. Menciona los comandos que de verdad has usado.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Creo una rama para mi cambio, hago commits pequeños y luego la uno a la principal. Si algo falla, puedo revisar el historial.</p></div>
+                <div><h3>Evita</h3><p>Confundir Git con GitHub: Git es la herramienta y GitHub es un servicio que aloja repositorios.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Técnica" data-question="¿Cómo encuentras un error en tu código?">
+              <summary><span class="qa-type">Técnica</span> ¿Cómo encuentras un error en tu código?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Que tengas un método y no pruebes al azar.</p></div>
+                <div><h3>Cómo responder</h3><p>Reproduce el error, lee el mensaje, reduce el problema, prueba una idea a la vez y confirma que no dañaste otra cosa.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>Primero repito el error con los mismos datos. Leo la línea que indica el mensaje, reviso los valores con el depurador y cambio una sola cosa por vez.</p></div>
+                <div><h3>Evita</h3><p>Decir que copias la primera solución que aparece.</p></div>
+              </div>
+            </details>
+            <details class="qa" data-type="Tus preguntas" data-question="¿Tienes alguna pregunta para nosotros?">
+              <summary><span class="qa-type">Tus preguntas</span> ¿Tienes alguna pregunta para nosotros?</summary>
+              <div class="qa-body">
+                <div><h3>Qué quieren saber</h3><p>Tu interés real por el cargo.</p></div>
+                <div><h3>Cómo responder</h3><p>Lleva dos o tres preguntas sobre el trabajo diario, el equipo y cómo se aprende allí.</p></div>
+                <div class="qa-example"><h3>Ejemplo</h3><p>¿Cómo sería mi primer mes? ¿Quién me acompañaría al empezar? ¿Cuáles son los siguientes pasos del proceso?</p></div>
+                <div><h3>Evita</h3><p>Decir «no, todo claro».</p></div>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-grid">
+      <div class="stack">
+        <p><strong>FijoWeb</strong> es un proyecto estudiantil gratuito para la asignatura Informática y Convergencia Tecnológica. No es un sitio oficial de la CUN ni de las entidades enlazadas.</p>
+        <p class="small">Enlaces y datos revisados el 29 de diciembre de 2026.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <ul>
+          <li><a href="contact.html#privacidad">Privacidad</a></li>
+          <li><a href="contact.html#fuentes">Fuentes</a></li>
+          <li><a href="contact.html#comentarios">Enviar comentarios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/interviews.js"></script>
+</body>
+</html>

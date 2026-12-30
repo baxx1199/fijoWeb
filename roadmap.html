@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es-CO" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tu ruta para buscar empleo | FijoWeb</title>
+  <meta name="description" content="Plan de seis etapas con lista de tareas y barra de progreso para conseguir tu primer empleo en tecnología.">
+  <meta property="og:title" content="Tu ruta para buscar empleo | FijoWeb">
+  <meta property="og:description" content="Plan de seis etapas con lista de tareas y barra de progreso para conseguir tu primer empleo en tecnología.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta name="theme-color" content="#ffc914">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="header-row">
+        <a class="brand" href="index.html" aria-label="FijoWeb, ir al inicio">FijoWeb</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-icon="menu">Menú</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="roadmap.html" aria-current="page">Tu ruta</a></li>
+          <li><a href="cv-builder.html">Hoja de vida</a></li>
+          <li><a href="courses.html">Cursos</a></li>
+          <li><a href="portals.html">Portales</a></li>
+          <li><a href="interviews.html">Entrevistas</a></li>
+          <li><a href="resources.html">Recursos</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-head ">
+      <div class="wrap stack">
+        <h1>Tu ruta paso a paso</h1>
+        <p class="lead">Seis etapas y 23 tareas cortas. Márcalas a tu ritmo: tu avance queda guardado en este navegador.</p>
+      </div>
+    </div>
+
+    <div class="progress-panel">
+      <div class="wrap">
+        <div class="progress-top"><span id="progress-message" role="status">Tu avance</span><span id="progress-label">0 de 23 tareas</span></div>
+        <div class="road" role="progressbar" aria-label="Avance de la ruta" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="road-track"><div class="road-fill"></div></div>
+          <div class="road-bus" aria-hidden="true">
+            <svg viewBox="0 0 72 44" focusable="false"><rect x="2" y="4" width="66" height="31" rx="5" fill="#c90f54" stroke="#15173a" stroke-width="3"/><path d="M9 11h11v10H9zM24 11h11v10H24zM39 11h11v10H39z" fill="#fff"/><path d="M54 11h13v13H54z" fill="#ffc914"/><path d="M4 27h62" stroke="#ffc914" stroke-width="3"/><circle cx="18" cy="36" r="6" fill="#fff" stroke="#15173a" stroke-width="4"/><circle cx="54" cy="36" r="6" fill="#fff" stroke="#15173a" stroke-width="4"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="wrap stack-lg">
+        <ol class="stages">
+          <li class="stage">
+            <div class="stage-head">
+              <span class="stage-plate">Etapa 1</span>
+              <h2>Elige tu punto de partida</h2>
+              <p>Un área concreta hace más fácil todo lo demás.</p>
+              <a href="courses.html">Buscar un curso corto</a>
+            </div>
+            <ul class="tasks">
+              <li><label class="task"><input type="checkbox" id="task-1"><span><strong>Elige un área para empezar</strong>Soporte, desarrollo, datos, redes, pruebas o diseño. Puedes cambiar después.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-2"><span><strong>Lee 10 ofertas junior de esa área</strong>Anota qué habilidades se repiten.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-3"><span><strong>Marca lo que ya sabes y lo que te falta</strong>Elige solo dos habilidades para aprender primero.</span></label></li>
+            </ul>
+          </li>
+          <li class="stage">
+            <div class="stage-head">
+              <span class="stage-plate">Etapa 2</span>
+              <h2>Prepara tus evidencias</h2>
+              <p>Sin experiencia laboral, tus proyectos hablan por ti.</p>
+              <a href="courses.html">Ver cursos gratuitos</a>
+            </div>
+            <ul class="tasks">
+              <li><label class="task"><input type="checkbox" id="task-4"><span><strong>Termina un curso corto</strong>Mejor uno completo que cinco a medias.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-5"><span><strong>Haz un proyecto pequeño y real</strong>Una página para un negocio del barrio, un inventario o un informe con datos abiertos.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-6"><span><strong>Publícalo con una explicación clara</strong>Qué problema resuelve, qué usaste y qué aprendiste.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-7"><span><strong>Pide a otra persona que lo pruebe</strong>Corrige lo que no entienda.</span></label></li>
+            </ul>
+          </li>
+          <li class="stage">
+            <div class="stage-head">
+              <span class="stage-plate">Etapa 3</span>
+              <h2>Arma tu hoja de vida</h2>
+              <p>Una página, clara y adaptada a la oferta.</p>
+              <a href="cv-builder.html">Crear mi hoja de vida</a>
+            </div>
+            <ul class="tasks">
+              <li><label class="task"><input type="checkbox" id="task-8"><span><strong>Crea tu hoja de vida en una columna</strong>Usa nuestro creador y descárgala en PDF.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-9"><span><strong>Usa las palabras de la oferta</strong>Solo las de habilidades que sí tienes.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-10"><span><strong>Pide a alguien que revise la ortografía</strong>Lee en voz alta para encontrar errores.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-11"><span><strong>Actualiza tu perfil de LinkedIn</strong>Con el mismo cargo y los mismos datos.</span></label></li>
+            </ul>
+          </li>
+          <li class="stage">
+            <div class="stage-head">
+              <span class="stage-plate">Etapa 4</span>
+              <h2>Postúlate con orden</h2>
+              <p>Pocas postulaciones bien hechas, cada semana.</p>
+              <a href="portals.html">Ver portales de empleo</a>
+            </div>
+            <ul class="tasks">
+              <li><label class="task"><input type="checkbox" id="task-12"><span><strong>Regístrate en tres portales</strong>Incluye la Agencia Pública de Empleo del SENA.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-13"><span><strong>Crea alertas con tu cargo y tu ciudad</strong>Así las ofertas llegan a tu correo.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-14"><span><strong>Postúlate a cinco ofertas por semana</strong>Adapta el perfil de tu hoja de vida a cada una.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-15"><span><strong>Lleva un registro de cada postulación</strong>Empresa, cargo, fecha, contacto y respuesta.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-16"><span><strong>Cuenta que estás buscando empleo</strong>Profesores, compañeros, familia y la oficina de egresados o prácticas de tu institución.</span></label></li>
+            </ul>
+          </li>
+          <li class="stage">
+            <div class="stage-head">
+              <span class="stage-plate">Etapa 5</span>
+              <h2>Practica la entrevista</h2>
+              <p>Hablar de lo que sabes también se entrena.</p>
+              <a href="interviews.html">Practicar preguntas</a>
+            </div>
+            <ul class="tasks">
+              <li><label class="task"><input type="checkbox" id="task-17"><span><strong>Prepara tu presentación de un minuto</strong>Quién eres, qué sabes hacer y qué buscas.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-18"><span><strong>Escribe dos historias con el método STAR</strong>Situación, tarea, acción y resultado.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-19"><span><strong>Practica cinco preguntas en voz alta</strong>Grábate con el celular y escúchate.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-20"><span><strong>Investiga la empresa</strong>Qué hace, qué ofrece y qué tecnologías menciona.</span></label></li>
+            </ul>
+          </li>
+          <li class="stage">
+            <div class="stage-head">
+              <span class="stage-plate">Etapa 6</span>
+              <h2>Decide y sigue avanzando</h2>
+              <p>Cada proceso te deja algo, aunque la respuesta sea no.</p>
+            </div>
+            <ul class="tasks">
+              <li><label class="task"><input type="checkbox" id="task-21"><span><strong>Agradece después de cada entrevista</strong>Un mensaje corto el mismo día o al siguiente.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-22"><span><strong>Pide retroalimentación si no quedas</strong>Pregunta qué podrías mejorar.</span></label></li>
+              <li><label class="task"><input type="checkbox" id="task-23"><span><strong>Revisa la oferta antes de firmar</strong>Tipo de contrato, salario, horario y seguridad social. Un empleador serio no te cobra por contratarte.</span></label></li>
+            </ul>
+          </li>
+        </ol>
+        <div class="notice" data-icon="lock">
+          <div class="stack">
+            <p><strong>Tu avance se guarda solo en este navegador.</strong> No lo enviamos a ningún lugar. Si cambias de dispositivo, no lo verás allí.</p>
+            <button class="btn btn-danger btn-small" type="button" id="roadmap-erase">Borrar mi avance</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-grid">
+      <div class="stack">
+        <p><strong>FijoWeb</strong> es un proyecto estudiantil gratuito para la asignatura Informática y Convergencia Tecnológica. No es un sitio oficial de la CUN ni de las entidades enlazadas.</p>
+        <p class="small">Enlaces y datos revisados el 29 de diciembre de 2026.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <ul>
+          <li><a href="contact.html#privacidad">Privacidad</a></li>
+          <li><a href="contact.html#fuentes">Fuentes</a></li>
+          <li><a href="contact.html#comentarios">Enviar comentarios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/roadmap.js"></script>
+</body>
+</html>

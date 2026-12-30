@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es-CO" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cursos gratuitos de tecnología | FijoWeb</title>
+  <meta name="description" content="12 cursos gratuitos de programación, datos, redes, ciberseguridad y nube, con duración, idioma y certificado.">
+  <meta property="og:title" content="Cursos gratuitos de tecnología | FijoWeb">
+  <meta property="og:description" content="12 cursos gratuitos de programación, datos, redes, ciberseguridad y nube, con duración, idioma y certificado.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta name="theme-color" content="#ffc914">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="header-row">
+        <a class="brand" href="index.html" aria-label="FijoWeb, ir al inicio">FijoWeb</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-icon="menu">Menú</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="roadmap.html">Tu ruta</a></li>
+          <li><a href="cv-builder.html">Hoja de vida</a></li>
+          <li><a href="courses.html" aria-current="page">Cursos</a></li>
+          <li><a href="portals.html">Portales</a></li>
+          <li><a href="interviews.html">Entrevistas</a></li>
+          <li><a href="resources.html">Recursos</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-head accent-blue">
+      <div class="wrap stack">
+        <h1>Cursos gratis para empezar</h1>
+        <p class="lead">Doce cursos introductorios que revisamos en la página de cada proveedor el 29 de diciembre de 2026. Elige uno y termínalo.</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="wrap stack-lg" data-catalog="courses">
+        <div class="filters">
+          <div class="chips" role="group" aria-label="Filtrar por área">
+            <button class="chip" type="button" value="" aria-pressed="true">Todas las áreas</button>
+            <button class="chip" type="button" value="Programación" aria-pressed="false">Programación</button>
+            <button class="chip" type="button" value="Datos" aria-pressed="false">Datos</button>
+            <button class="chip" type="button" value="Redes y soporte" aria-pressed="false">Redes y soporte</button>
+            <button class="chip" type="button" value="Ciberseguridad" aria-pressed="false">Ciberseguridad</button>
+            <button class="chip" type="button" value="Nube" aria-pressed="false">Nube</button>
+          </div>
+          <div class="filter-selects">
+            <div class="field">
+              <label for="duration">Duración</label>
+              <select id="duration" name="duration">
+                <option value="">Cualquiera</option>
+                <option value="short">Hasta 8 horas</option>
+                <option value="long">Más de 8 horas</option>
+                <option value="flex">A tu ritmo, sin duración fija</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="language">Idioma</label>
+              <select id="language" name="language">
+                <option value="">Cualquiera</option>
+                <option value="Español">Español</option>
+                <option value="Inglés">Inglés</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="certificate">Certificado gratis</label>
+              <select id="certificate" name="certificate">
+                <option value="">Todos</option>
+                <option value="true">Con certificado o insignia</option>
+                <option value="false">Sin certificado</option>
+              </select>
+            </div>
+          </div>
+          <p class="muted" data-count role="status"></p>
+        </div>
+        <noscript><p class="notice">Esta lista necesita JavaScript para mostrarse. Actívalo en tu navegador.</p></noscript>
+        <ul class="cards"></ul>
+        <div class="empty stack" hidden>
+          <p><strong>Ningún curso cumple esos filtros.</strong> Quita algún filtro para ver más opciones.</p>
+          <button class="btn btn-small" type="button" data-reset>Quitar filtros</button>
+        </div>
+      </div>
+    </div>
+    <div class="section section-mist">
+      <div class="wrap split">
+        <h2>Antes de inscribirte</h2>
+        <ul class="stack">
+          <li>Casi todos piden crear una cuenta gratuita. Ninguno de esta lista cobra por el curso.</li>
+          <li>Los exámenes de certificación profesional, como AZ-900 o PCEP, son aparte y se pagan. No los necesitas para terminar el curso.</li>
+          <li>Los cursos del SENA abren y cierran cupos. Si no puedes inscribirte hoy, revisa de nuevo en unos días.</li>
+          <li>Las condiciones pueden cambiar. Si una página te pide pagar, no sigas y cuéntanos.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-grid">
+      <div class="stack">
+        <p><strong>FijoWeb</strong> es un proyecto estudiantil gratuito para la asignatura Informática y Convergencia Tecnológica. No es un sitio oficial de la CUN ni de las entidades enlazadas.</p>
+        <p class="small">Enlaces y datos revisados el 29 de diciembre de 2026.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <ul>
+          <li><a href="contact.html#privacidad">Privacidad</a></li>
+          <li><a href="contact.html#fuentes">Fuentes</a></li>
+          <li><a href="contact.html#comentarios">Enviar comentarios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/courses-data.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

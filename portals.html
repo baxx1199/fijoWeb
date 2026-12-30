@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es-CO" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portales de empleo en Colombia | FijoWeb</title>
+  <meta name="description" content="11 portales para encontrar empleos junior y prácticas de tecnología en Colombia, con filtros y consejos.">
+  <meta property="og:title" content="Portales de empleo en Colombia | FijoWeb">
+  <meta property="og:description" content="11 portales para encontrar empleos junior y prácticas de tecnología en Colombia, con filtros y consejos.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta name="theme-color" content="#ffc914">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="header-row">
+        <a class="brand" href="index.html" aria-label="FijoWeb, ir al inicio">FijoWeb</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-icon="menu">Menú</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="roadmap.html">Tu ruta</a></li>
+          <li><a href="cv-builder.html">Hoja de vida</a></li>
+          <li><a href="courses.html">Cursos</a></li>
+          <li><a href="portals.html" aria-current="page">Portales</a></li>
+          <li><a href="interviews.html">Entrevistas</a></li>
+          <li><a href="resources.html">Recursos</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-head accent-ink">
+      <div class="wrap stack">
+        <h1>Dónde buscar tu primer empleo</h1>
+        <p class="lead">Once portales con ofertas en Colombia. Regístrate en tres, crea alertas y revisa las ofertas nuevas dos veces por semana.</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="wrap stack-lg" data-catalog="portals">
+        <div class="filters">
+          <div class="chips" role="group" aria-label="Filtrar por tipo de portal">
+            <button class="chip" type="button" value="" aria-pressed="true">Todos</button>
+            <button class="chip" type="button" value="Público" aria-pressed="false">Público</button>
+            <button class="chip" type="button" value="General" aria-pressed="false">General</button>
+            <button class="chip" type="button" value="Especializado en TI" aria-pressed="false">Especializado en TI</button>
+          </div>
+          <div class="filter-selects">
+            <div class="field">
+              <label for="tag">Qué buscas</label>
+              <select id="tag" name="tag">
+                <option value="">Todo</option>
+                <option value="Junior">Ofertas junior</option>
+                <option value="Prácticas">Prácticas o pasantías</option>
+                <option value="Remoto">Trabajo remoto</option>
+                <option value="Registro gratuito">Registro gratuito confirmado</option>
+              </select>
+            </div>
+          </div>
+          <p class="muted" data-count role="status"></p>
+        </div>
+        <noscript><p class="notice">Esta lista necesita JavaScript para mostrarse. Actívalo en tu navegador.</p></noscript>
+        <ul class="cards"></ul>
+        <div class="empty stack" hidden>
+          <p><strong>Ningún portal cumple esos filtros.</strong> Quita algún filtro para ver más opciones.</p>
+          <button class="btn btn-small" type="button" data-reset>Quitar filtros</button>
+        </div>
+      </div>
+    </div>
+    <div class="section section-mist">
+      <div class="wrap split">
+        <h2>Cuídate de las ofertas falsas</h2>
+        <ul class="stack">
+          <li>No pagues por entrevistas, exámenes, uniformes o cursos para que te contraten.</li>
+          <li>No envíes foto de tu cédula, claves ni datos bancarios antes de tener una oferta formal.</li>
+          <li>Busca la empresa por tu cuenta y confirma que el correo use su dominio.</li>
+          <li>Desconfía si prometen mucho dinero sin explicar qué harías.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-grid">
+      <div class="stack">
+        <p><strong>FijoWeb</strong> es un proyecto estudiantil gratuito para la asignatura Informática y Convergencia Tecnológica. No es un sitio oficial de la CUN ni de las entidades enlazadas.</p>
+        <p class="small">Enlaces y datos revisados el 29 de diciembre de 2026.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <ul>
+          <li><a href="contact.html#privacidad">Privacidad</a></li>
+          <li><a href="contact.html#fuentes">Fuentes</a></li>
+          <li><a href="contact.html#comentarios">Enviar comentarios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/portals-data.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

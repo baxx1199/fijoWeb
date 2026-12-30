@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es-CO" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crea tu hoja de vida | FijoWeb</title>
+  <meta name="description" content="Crea gratis una hoja de vida de una columna, compatible con filtros ATS, y descárgala en PDF desde tu navegador.">
+  <meta property="og:title" content="Crea tu hoja de vida | FijoWeb">
+  <meta property="og:description" content="Crea gratis una hoja de vida de una columna, compatible con filtros ATS, y descárgala en PDF desde tu navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta name="theme-color" content="#ffc914">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="header-row">
+        <a class="brand" href="index.html" aria-label="FijoWeb, ir al inicio">FijoWeb</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-icon="menu">Menú</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="roadmap.html">Tu ruta</a></li>
+          <li><a href="cv-builder.html" aria-current="page">Hoja de vida</a></li>
+          <li><a href="courses.html">Cursos</a></li>
+          <li><a href="portals.html">Portales</a></li>
+          <li><a href="interviews.html">Entrevistas</a></li>
+          <li><a href="resources.html">Recursos</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="no-print">
+    <div class="page-head accent-magenta">
+      <div class="wrap stack">
+        <h1>Crea tu hoja de vida</h1>
+        <p class="lead">Escribe, mira el resultado al instante y descárgala en PDF. El formato de una columna ayuda a que los filtros automáticos (ATS) la lean bien.</p>
+      </div>
+    </div>
+    </div>
+
+    <div class="section">
+      <div class="wrap stack-lg">
+        <div class="notice no-print" data-icon="lock">
+          <p><strong>Tus datos no salen de este navegador.</strong> No los enviamos ni los guardamos en ningún servidor. Si usas un computador compartido, bórralos al terminar.</p>
+        </div>
+        <noscript><p class="notice">El creador necesita JavaScript. Actívalo en tu navegador o descarga la plantilla editable en la página de recursos.</p></noscript>
+        <div class="cv-layout">
+          <form class="cv-form no-print" id="cv-form" autocomplete="on" novalidate>
+            <div class="btn-row">
+              <button class="btn btn-outline btn-small" type="button" id="cv-example">Cargar un ejemplo</button>
+              <a class="btn btn-outline btn-small" href="#cv-preview">Ver vista previa</a>
+              <button class="btn btn-danger btn-small" type="button" id="cv-erase">Borrar mis datos</button>
+            </div>
+            <p class="small muted" id="cv-status" role="status">Se guarda solo mientras escribes.</p>
+    <details class="cv-block" open>
+      <summary>Datos de contacto</summary>
+      <div class="cv-block-body">
+        <p class="tip">No pongas foto, número de cédula, estado civil ni dirección exacta. No hacen falta para postularte y son datos que conviene proteger.</p>
+        <div class="field-grid">
+    <div class="field span-2">
+      <label for="name">Nombre completo</label>
+      <input id="name" name="name" type="text" autocomplete="name">
+    </div>
+    <div class="field span-2">
+      <label for="role">Cargo que buscas</label>
+      <input id="role" name="role" type="text" aria-describedby="role-hint">
+      <span class="hint" id="role-hint">Ejemplo: Desarrollador web junior</span>
+    </div>
+    <div class="field">
+      <label for="city">Ciudad</label>
+      <input id="city" name="city" type="text" autocomplete="address-level2">
+    </div>
+    <div class="field">
+      <label for="phone">Teléfono</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel">
+    </div>
+    <div class="field span-2">
+      <label for="email">Correo</label>
+      <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-hint">
+      <span class="hint" id="email-hint">Usa uno con tu nombre.</span>
+      <span class="error" id="email-error" role="alert" hidden>Revisa el correo. Debe verse así: nombre@correo.com</span>
+    </div>
+    <div class="field">
+      <label for="linkedin">LinkedIn</label>
+      <input id="linkedin" name="linkedin" type="url" aria-describedby="linkedin-hint">
+      <span class="hint" id="linkedin-hint">Opcional. Pega el enlace de tu perfil.</span>
+    </div>
+    <div class="field">
+      <label for="portfolio">GitHub o portafolio</label>
+      <input id="portfolio" name="portfolio" type="url" aria-describedby="portfolio-hint">
+      <span class="hint" id="portfolio-hint">Opcional.</span>
+    </div>
+        </div>
+      </div>
+    </details>
+    <details class="cv-block" open>
+      <summary>Perfil</summary>
+      <div class="cv-block-body">
+        <p class="tip">Tres frases: qué estudias o sabes, qué puedes hacer y qué buscas. Evita frases vacías como «proactivo y dinámico».</p>
+    <div class="field">
+      <label for="profile">Sobre ti</label>
+      <textarea id="profile" name="profile" rows="4" aria-describedby="profile-hint"></textarea>
+      <span class="hint" id="profile-hint">Entre 80 y 500 caracteres.</span>
+    </div>
+      </div>
+    </details>
+    <details class="cv-block" open>
+      <summary>Habilidades técnicas</summary>
+      <div class="cv-block-body">
+        <p class="tip">Usa las mismas palabras de la oferta, solo si de verdad manejas esa herramienta: te pueden preguntar por ella.</p>
+    <div class="field">
+      <label for="skills">Habilidades</label>
+      <textarea id="skills" name="skills" rows="4" aria-describedby="skills-hint"></textarea>
+      <span class="hint" id="skills-hint">Sepáralas con comas. Ejemplo: HTML, CSS, SQL, soporte a usuarios</span>
+    </div>
+      </div>
+    </details>
+    <details class="cv-block" open>
+      <summary>Proyectos</summary>
+      <div class="cv-block-body">
+        <p class="tip">Si no tienes experiencia, esta es tu sección más importante. Un trabajo de clase bien explicado cuenta.</p>
+        <div class="cv-block-body" data-entries="projects" style="padding: 0"></div>
+        <div><button class="btn btn-outline btn-small" type="button" data-add="projects"></button></div>
+      </div>
+    </details>
+    <details class="cv-block">
+      <summary>Experiencia</summary>
+      <div class="cv-block-body">
+        <p class="tip">Incluye trabajos de otras áreas, prácticas o voluntariado. Atención al cliente y manejo de caja también muestran habilidades útiles.</p>
+        <div class="cv-block-body" data-entries="experience" style="padding: 0"></div>
+        <div><button class="btn btn-outline btn-small" type="button" data-add="experience"></button></div>
+      </div>
+    </details>
+    <details class="cv-block">
+      <summary>Educación</summary>
+      <div class="cv-block-body">
+        <p class="tip">Pon primero lo más reciente. Si estás estudiando, escribe «en curso».</p>
+        <div class="cv-block-body" data-entries="education" style="padding: 0"></div>
+        <div><button class="btn btn-outline btn-small" type="button" data-add="education"></button></div>
+      </div>
+    </details>
+    <details class="cv-block">
+      <summary>Cursos y certificados</summary>
+      <div class="cv-block-body">
+        <p class="tip">Elige los que se relacionan con el cargo. Entre tres y cinco es suficiente.</p>
+        <div class="cv-block-body" data-entries="courses" style="padding: 0"></div>
+        <div><button class="btn btn-outline btn-small" type="button" data-add="courses"></button></div>
+      </div>
+    </details>
+    <details class="cv-block">
+      <summary>Idiomas</summary>
+      <div class="cv-block-body">
+        <p class="tip">Sé honesto con el nivel: A1 y A2 es básico, B1 y B2 es intermedio, C1 y C2 es avanzado.</p>
+    <div class="field">
+      <label for="languages">Idiomas y nivel</label>
+      <textarea id="languages" name="languages" rows="4" aria-describedby="languages-hint"></textarea>
+      <span class="hint" id="languages-hint">Ejemplo: Español nativo, Inglés A2</span>
+    </div>
+      </div>
+    </details>
+          </form>
+
+          <div class="cv-side" id="cv-preview">
+            <div class="btn-row no-print">
+              <button class="btn" type="button" data-print data-icon="download">Descargar en PDF</button>
+            </div>
+            <p class="small muted no-print">Se abre la ventana de impresión. En «Destino» o «Impresora» elige «Guardar como PDF» y desactiva «Encabezados y pies de página».</p>
+            <section class="cv-paper-frame" aria-label="Vista previa de la hoja de vida" tabindex="0">
+              <article class="cv-paper" id="cv-paper"></article>
+            </section>
+            <section class="stack no-print" aria-labelledby="check-title">
+              <h2 id="check-title" style="font-size: 1.4rem">Antes de enviarla</h2>
+              <ul class="cv-check" id="cv-check"></ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-grid">
+      <div class="stack">
+        <p><strong>FijoWeb</strong> es un proyecto estudiantil gratuito para la asignatura Informática y Convergencia Tecnológica. No es un sitio oficial de la CUN ni de las entidades enlazadas.</p>
+        <p class="small">Enlaces y datos revisados el 29 de diciembre de 2026.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <ul>
+          <li><a href="contact.html#privacidad">Privacidad</a></li>
+          <li><a href="contact.html#fuentes">Fuentes</a></li>
+          <li><a href="contact.html#comentarios">Enviar comentarios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cv-builder.js"></script>
+</body>
+</html>
