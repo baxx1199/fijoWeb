@@ -36,7 +36,14 @@
     team.replaceChildren(...config.team.map((member) => {
       const item = el("li");
       item.append(el("strong", {}, member.name));
-      if (member.role) item.append(el("span", {}, member.role));
+      const facts = el("dl", { class: "facts" });
+      [["Rol", member.role], ["Carrera", member.program], ["Ficha", member.group]].forEach(([term, value]) => {
+        if (!value) return;
+        const row = el("div");
+        row.append(el("dt", {}, term), el("dd", {}, value));
+        facts.append(row);
+      });
+      if (facts.children.length) item.append(facts);
       return item;
     }));
   }

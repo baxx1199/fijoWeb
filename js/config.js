@@ -8,11 +8,11 @@ window.SITE_CONFIG = {
   podcastFile: "assets/media/aca-podcast-informatica.mp3",
 
   // Google Forms link for the feedback form. Example: "https://docs.google.com/forms/d/e/XXXX/viewform"
-  feedbackFormUrl: "",
+  feedbackFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLScXPdrXZi4rjymsxvsPUeFczWn-Z8U0MkOaW8wygdNTbwQnZQ/viewform",
 
-  // Team members, exactly as they should appear on the page. "role" is optional.
+  // Team members, exactly as they should appear on the page. Every field except "name" is optional.
   team: [
-    { name: "María José Orozco", role: "" },
-    { name: "Joshua Julián Cobos", role: "" }
+    { name: "María José Orozco", role: "Estudiante", program: "Ingeniería Industrial", group: "56655" },
+    { name: "Joshua Julián Cobos", role: "Estudiante", program: "Ingeniería de Software", group: "55629" }
   ]
 };

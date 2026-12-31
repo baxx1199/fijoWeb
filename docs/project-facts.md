@@ -9,7 +9,7 @@ Información comprobada el 29 de diciembre de 2026. Sirve como insumo: conviene 
 - **Problema:** quienes buscan su primer empleo en tecnología suelen tener poca orientación sobre hoja de vida, entrevistas, formación y dónde postularse, y muchas personas no pueden pagar ayuda.
 - **Público:** estudiantes y principiantes en Colombia, sobre todo con recursos limitados.
 - **Solución:** una plataforma web gratuita, sin registro, que guía paso a paso.
-- **Integrantes:** María José Orozco y Joshua Julián Cobos
+- **Integrantes:** María José Orozco (Ingeniería Industrial, ficha 56655) y Joshua Julián Cobos (Ingeniería de Software, ficha 55629), estudiantes
 - **Enlace del sitio:** https://baxx1199.github.io/fijoWeb/
 
 ## Dato de contexto
@@ -42,7 +42,7 @@ Fuente: DANE (11 de diciembre de 2026). *Mercado laboral de la juventud, trimest
 | Documento editable (DOCX) | Plantilla de hoja de vida | Listo |
 | Video (YouTube) | Recursos | Pendiente de grabar |
 | Audio (MP3) | Recursos | Listo |
-| Formulario en la nube (Google Forms) | Contacto y encuesta | Pendiente de crear |
+| Formulario en la nube (Google Forms) | Contacto | Listo |
 
 **Convergencia tecnológica:** un mismo contenido, la ruta de seis etapas, se ofrece como página interactiva, infografía y PDF, y se resume en audio y video. Todo se consulta desde un solo sitio en celular o computador.
 
@@ -140,6 +140,7 @@ Se consultó la página oficial de cada curso: los 12 primeros el 29 de diciembr
 
 - [ ] Enviar la encuesta (`docs/survey.md`) y agregar los resultados al informe.
 - [x] Grabar el podcast.
-- [ ] Grabar el video y crear el formulario de comentarios (`docs/feedback-form.md`).
-- [ ] Completar `js/config.js` con el video y el formulario. Los nombres y el audio ya están.
+- [x] Crear el formulario de comentarios (`docs/feedback-form.md`).
+- [ ] Grabar el video.
+- [ ] Completar `js/config.js` con el video. Los nombres, el audio y el formulario ya están.
 - [ ] Revisar todos los textos y confirmar que el equipo está de acuerdo con ellos.

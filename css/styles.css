@@ -366,6 +366,8 @@ audio { width: 100%; }
 .team { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
 .team li { padding: 1rem; border: 2px solid var(--ink); border-radius: 8px; }
 .team strong { display: block; font-size: 1.15rem; }
+.team .facts { margin-top: 0.6rem; }
+.team .facts div { grid-template-columns: 5rem minmax(0, 1fr); }
 .source-list { display: grid; gap: 0.7rem; padding-left: 1.2rem; }
 
 /* Footer */
