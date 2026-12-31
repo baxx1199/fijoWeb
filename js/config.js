@@ -5,15 +5,14 @@ window.SITE_CONFIG = {
 
   // Audio file for the podcast. Copy it to assets/media/ and write its path.
   // Example: "assets/media/podcast.mp3"
-  podcastFile: "",
+  podcastFile: "assets/media/aca-podcast-informatica.mp3",
 
   // Google Forms link for the feedback form. Example: "https://docs.google.com/forms/d/e/XXXX/viewform"
   feedbackFormUrl: "",
 
-  // Team members, exactly as they should appear on the page.
+  // Team members, exactly as they should appear on the page. "role" is optional.
   team: [
-    { name: "[Nombre integrante 1]", role: "[Rol o aporte]" },
-    { name: "[Nombre integrante 2]", role: "[Rol o aporte]" },
-    { name: "[Nombre integrante 3]", role: "[Rol o aporte]" }
+    { name: "María José Orozco", role: "" },
+    { name: "Joshua Julián Cobos", role: "" }
   ]
 };

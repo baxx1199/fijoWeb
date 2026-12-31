@@ -35,7 +35,8 @@
   if (team) {
     team.replaceChildren(...config.team.map((member) => {
       const item = el("li");
-      item.append(el("strong", {}, member.name), el("span", {}, member.role));
+      item.append(el("strong", {}, member.name));
+      if (member.role) item.append(el("span", {}, member.role));
       return item;
     }));
   }

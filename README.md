@@ -30,4 +30,4 @@ GitHub repository → Settings → Pages → Deploy from a branch → `main` / `
 
 ## Documents
 
-`docs/` holds the survey, the podcast and video scripts, and the project facts (all in Spanish).
+`docs/` holds the survey, the feedback form text, the podcast and video scripts, and the project facts (all in Spanish).
