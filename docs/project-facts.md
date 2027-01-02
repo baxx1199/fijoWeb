@@ -7,7 +7,7 @@ Información comprobada el 29 de diciembre de 2026. Sirve como insumo: conviene 
 - **Nombre:** FijoWeb
 - **Asignatura:** Informática y Convergencia Tecnológica (CUN, Colombia)
 - **Problema:** quienes buscan su primer empleo en tecnología suelen tener poca orientación sobre hoja de vida, entrevistas, formación y dónde postularse, y muchas personas no pueden pagar ayuda.
-- **Público:** estudiantes y principiantes en Colombia, sobre todo con recursos limitados.
+- **Público:** estudiantes universitarios en Colombia que buscan sus primeras prácticas o su primer empleo en tecnología, sobre todo con recursos limitados.
 - **Solución:** una plataforma web gratuita, sin registro, que guía paso a paso.
 - **Integrantes:** María José Orozco (Ingeniería Industrial, ficha 56655) y Joshua Julián Cobos (Ingeniería de Software, ficha 55629), estudiantes
 - **Enlace del sitio:** https://baxx1199.github.io/fijoWeb/
@@ -59,7 +59,8 @@ Fuente: DANE (11 de diciembre de 2026). *Mercado laboral de la juventud, trimest
 ## Diseño
 
 - **Concepto:** la tabla de ruta de las busetas colombianas. El recorrido va de «Sin experiencia» a «Primer empleo».
-- **Colores:** amarillo `#FFC914`, azul `#1737C8`, magenta `#C90F54`, verde `#00704C` y tinta `#15173A`.
+- **Colores de base («marfil y dorado»):** marfil `#FFFAF2`, tinta `#15173A`, texto secundario `#4A4D70`, dorado `#EBB94A` y azul de enlaces `#1737C8`.
+- **Colores de los letreros:** amarillo `#FFC914`, azul `#1737C8`, magenta `#C90F54`, verde `#00704C` y marfil `#FFFAF2`, sobre un panel de tinta.
 - **Adaptable:** diseñado primero para celular.
 
 ## Accesibilidad

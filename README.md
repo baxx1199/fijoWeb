@@ -1,6 +1,6 @@
 # FijoWeb
 
-Free, step-by-step guide to a first IT job in Colombia. University project for "Informática y Convergencia Tecnológica" (CUN). Visitor-facing text is in Spanish.
+Free, step-by-step guide for university students in Colombia looking for their first tech internship or job. University project for "Informática y Convergencia Tecnológica" (CUN). Visitor-facing text is in Spanish.
 
 Live site: https://baxx1199.github.io/fijoWeb/
 
