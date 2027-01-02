@@ -11,8 +11,9 @@ window.SITE_CONFIG = {
   feedbackFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLScXPdrXZi4rjymsxvsPUeFczWn-Z8U0MkOaW8wygdNTbwQnZQ/viewform",
 
   // Team members, exactly as they should appear on the page. Every field except "name" is optional.
+  // "avatar" is a square image; the page crops it to a circle.
   team: [
-    { name: "María José Orozco", role: "Estudiante", program: "Ingeniería Industrial", group: "56655" },
-    { name: "Joshua Julián Cobos", role: "Estudiante", program: "Ingeniería de Software", group: "55629" }
+    { name: "María José Orozco", role: "Estudiante", program: "Ingeniería Industrial", group: "56655", avatar: "assets/team/maria.svg" },
+    { name: "Joshua Julián Cobos", role: "Estudiante", program: "Ingeniería de Software", group: "55629", avatar: "assets/team/julian.svg" }
   ]
 };

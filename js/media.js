@@ -35,15 +35,12 @@
   if (team) {
     team.replaceChildren(...config.team.map((member) => {
       const item = el("li");
+      // The portrait is decorative: the name is right below it.
+      if (member.avatar) item.append(el("img", { src: member.avatar, alt: "", width: "200", height: "200" }));
       item.append(el("strong", {}, member.name));
-      const facts = el("dl", { class: "facts" });
-      [["Rol", member.role], ["Carrera", member.program], ["Ficha", member.group]].forEach(([term, value]) => {
-        if (!value) return;
-        const row = el("div");
-        row.append(el("dt", {}, term), el("dd", {}, value));
-        facts.append(row);
+      [member.program, member.role, member.group && "Ficha " + member.group].forEach((line) => {
+        if (line) item.append(el("span", {}, line));
       });
-      if (facts.children.length) item.append(facts);
       return item;
     }));
   }
